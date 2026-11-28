@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T21:55",
+  "last_updated": "2026-11-28T20:52",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -26,40 +26,16 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "c91f5e2599fd",
-      "title": "Director of Workforce Development Programs",
-      "district": "University of Arkansas (UAF)",
-      "location": "Fayetteville, AR",
-      "url": "https://uasys.wd5.myworkdayjobs.com/en-US/UAF_External_Career_Site/job/Fayetteville-AR/Director-of-Workforce-Development-Programs_R0093967",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "workforce development",
-      "posted_date": "Posted 2 Days Ago",
-      "first_seen": "2026-11-27"
-    },
-    {
-      "id": "254ec7cb816f",
-      "title": "CORRECTIONS PROGRAM COORDINATOR",
+      "id": "223cd2422872",
+      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
       "district": "AR State Jobs",
       "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Tucker-Unit-CORRECTIONS-PROGRAM-COORDINATOR-AR-72168/1452756300/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program coordinator",
-      "posted_date": "",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "id": "a30c2ac52d4e",
-      "title": "HEALTH PROGRAM SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Fayetteville-HEALTH-PROGRAM-SPECIALIST-AR-72703/1413432700/",
+      "url": "https://arcareers.arkansas.gov/job/Arkadelphia-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1450946400/",
       "platform": "SuccessFactors",
       "category": "school",
       "match_reason": "program specialist",
       "posted_date": "",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-28"
     },
     {
       "id": "529271a88a6a",
