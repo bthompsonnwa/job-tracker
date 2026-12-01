@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T21:16",
+  "last_updated": "2026-12-01T03:44",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -24,6 +24,30 @@
       "match_reason": "college & career",
       "posted_date": "",
       "first_seen": "2026-11-19"
+    },
+    {
+      "id": "62615190d60e",
+      "title": "Digital Content Creator & Social Media Coordinator",
+      "district": "UCA",
+      "location": "Conway, AR",
+      "url": "https://jobs.uca.edu/postings/20043",
+      "platform": "PeopleAdmin",
+      "category": "school",
+      "match_reason": "content creator",
+      "posted_date": "",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "id": "223cd2422872",
+      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Arkadelphia-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1450946400/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "529271a88a6a",
