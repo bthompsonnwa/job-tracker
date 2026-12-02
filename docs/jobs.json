@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T03:44",
+  "last_updated": "2026-12-02T11:43",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -14,6 +14,18 @@
       "first_seen": "2026-05-04"
     },
     {
+      "id": "87b52b1a2a8f",
+      "title": "After School Staff for our 21st century CCLC program",
+      "district": "Springdale SD",
+      "location": "Parson Hills Elementary",
+      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=014633",
+      "platform": "WinOcular",
+      "category": "school",
+      "match_reason": "cclc",
+      "posted_date": "",
+      "first_seen": "2026-12-02"
+    },
+    {
       "id": "a5ed1547e498",
       "title": "Long Term Sub: Science/ College & Career Readiness (Feb-May 2027)",
       "district": "Springdale SD",
@@ -26,28 +38,16 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "62615190d60e",
-      "title": "Digital Content Creator & Social Media Coordinator",
-      "district": "UCA",
-      "location": "Conway, AR",
-      "url": "https://jobs.uca.edu/postings/20043",
-      "platform": "PeopleAdmin",
-      "category": "school",
-      "match_reason": "content creator",
-      "posted_date": "",
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "223cd2422872",
-      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "id": "a30c2ac52d4e",
+      "title": "HEALTH PROGRAM SPECIALIST",
       "district": "AR State Jobs",
       "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Arkadelphia-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1450946400/",
+      "url": "https://arcareers.arkansas.gov/job/Fayetteville-HEALTH-PROGRAM-SPECIALIST-AR-72703/1413432700/",
       "platform": "SuccessFactors",
       "category": "school",
       "match_reason": "program specialist",
       "posted_date": "",
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-02"
     },
     {
       "id": "529271a88a6a",
