@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T15:48",
+  "last_updated": "2026-12-04T21:28",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -38,18 +38,6 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "a30c2ac52d4e",
-      "title": "HEALTH PROGRAM SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Fayetteville-HEALTH-PROGRAM-SPECIALIST-AR-72703/1413432700/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-02"
-    },
-    {
       "id": "529271a88a6a",
       "title": "IT Specialist",
       "district": "VA Arkansas (USAJobs)",
@@ -60,6 +48,18 @@
       "match_reason": "VA IT",
       "posted_date": "",
       "first_seen": "2026-09-29"
+    },
+    {
+      "id": "b00e37e178cf",
+      "title": "2027/28 Colbert Junior High Librarian/Media Specialist",
+      "district": "Adzuna \u00b7 Fayetteville Public Schools",
+      "location": "Fayetteville, Washington County",
+      "url": "https://www.adzuna.com/details/5978310290?utm_medium=api&utm_source=344300f1",
+      "platform": "Adzuna",
+      "category": "community",
+      "match_reason": "media specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-04"
     }
   ],
   "sources": [
