@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T00:01",
+  "last_updated": "2026-12-10T04:06",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -36,6 +36,30 @@
       "match_reason": "college & career",
       "posted_date": "",
       "first_seen": "2026-11-19"
+    },
+    {
+      "id": "223cd2422872",
+      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Arkadelphia-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1450946400/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "0e75d94c765e",
+      "title": "HEALTH PROGRAM SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Springdale-HEALTH-PROGRAM-SPECIALIST-AR-72764/1457314800/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-10"
     },
     {
       "id": "529271a88a6a",
