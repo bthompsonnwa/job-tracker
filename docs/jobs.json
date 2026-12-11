@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T04:06",
+  "last_updated": "2026-12-11T06:31",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -50,18 +50,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "0e75d94c765e",
-      "title": "HEALTH PROGRAM SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Springdale-HEALTH-PROGRAM-SPECIALIST-AR-72764/1457314800/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "529271a88a6a",
       "title": "IT Specialist",
       "district": "VA Arkansas (USAJobs)",
@@ -72,6 +60,18 @@
       "match_reason": "VA IT",
       "posted_date": "",
       "first_seen": "2026-09-29"
+    },
+    {
+      "id": "e862fdc21d14",
+      "title": "Media Specialist / Librarian",
+      "district": "Adzuna \u00b7 Huntsville School District",
+      "location": "Saint Paul, Madison County",
+      "url": "https://www.adzuna.com/details/5997459903?utm_medium=api&utm_source=344300f1",
+      "platform": "Adzuna",
+      "category": "community",
+      "match_reason": "media specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-11"
     },
     {
       "id": "b00e37e178cf",
