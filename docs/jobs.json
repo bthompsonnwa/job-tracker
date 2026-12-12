@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:31",
+  "last_updated": "2026-12-12T06:29",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -24,30 +24,6 @@
       "match_reason": "cclc",
       "posted_date": "",
       "first_seen": "2026-12-02"
-    },
-    {
-      "id": "a5ed1547e498",
-      "title": "Long Term Sub: Science/ College & Career Readiness (Feb-May 2027)",
-      "district": "Springdale SD",
-      "location": "Don Tyson School of Innovation",
-      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=014625",
-      "platform": "WinOcular",
-      "category": "school",
-      "match_reason": "college & career",
-      "posted_date": "",
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "223cd2422872",
-      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Arkadelphia-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1450946400/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-10"
     },
     {
       "id": "529271a88a6a",
