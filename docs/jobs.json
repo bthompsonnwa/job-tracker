@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T04:19",
+  "last_updated": "2026-12-15T10:43",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -48,6 +48,18 @@
       "match_reason": "VA IT",
       "posted_date": "",
       "first_seen": "2026-09-29"
+    },
+    {
+      "id": "e862fdc21d14",
+      "title": "Media Specialist / Librarian",
+      "district": "Adzuna \u00b7 Huntsville School District",
+      "location": "Saint Paul, Madison County",
+      "url": "https://www.adzuna.com/details/5997459903?utm_medium=api&utm_source=344300f1",
+      "platform": "Adzuna",
+      "category": "community",
+      "match_reason": "media specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "b00e37e178cf",
