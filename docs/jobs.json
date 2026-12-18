@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T18:19",
+  "last_updated": "2026-12-18T18:04",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -36,6 +36,30 @@
       "match_reason": "help desk",
       "posted_date": "",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "738d232c6303",
+      "title": "COMMERCE PROGRAM SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-SPECIALIST-AR-72202/1459946100/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "edffcc571c6c",
+      "title": "MEDIA SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Little-Rock-MEDIA-SPECIALIST-AR-72207/1457992000/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "media specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-18"
     },
     {
       "id": "529271a88a6a",
