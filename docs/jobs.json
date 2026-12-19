@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T18:04",
+  "last_updated": "2026-12-19T17:33",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -38,30 +38,6 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "738d232c6303",
-      "title": "COMMERCE PROGRAM SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-SPECIALIST-AR-72202/1459946100/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-18"
-    },
-    {
-      "id": "edffcc571c6c",
-      "title": "MEDIA SPECIALIST",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Little-Rock-MEDIA-SPECIALIST-AR-72207/1457992000/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "media specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-18"
-    },
-    {
       "id": "529271a88a6a",
       "title": "IT Specialist",
       "district": "VA Arkansas (USAJobs)",
@@ -72,30 +48,6 @@
       "match_reason": "VA IT",
       "posted_date": "",
       "first_seen": "2026-09-29"
-    },
-    {
-      "id": "e862fdc21d14",
-      "title": "Media Specialist / Librarian",
-      "district": "Adzuna \u00b7 Huntsville School District",
-      "location": "Saint Paul, Madison County",
-      "url": "https://www.adzuna.com/details/5997459903?utm_medium=api&utm_source=344300f1",
-      "platform": "Adzuna",
-      "category": "community",
-      "match_reason": "media specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "id": "b00e37e178cf",
-      "title": "2027/28 Colbert Junior High Librarian/Media Specialist",
-      "district": "Adzuna \u00b7 Fayetteville Public Schools",
-      "location": "Fayetteville, Washington County",
-      "url": "https://www.adzuna.com/details/5978310290?utm_medium=api&utm_source=344300f1",
-      "platform": "Adzuna",
-      "category": "community",
-      "match_reason": "media specialist",
-      "posted_date": "",
-      "first_seen": "2026-12-16"
     }
   ],
   "sources": [
