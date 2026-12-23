@@ -1,29 +1,17 @@
 {
-  "last_updated": "2026-12-22T19:55",
+  "last_updated": "2026-12-23T19:34",
   "jobs": [
     {
-      "id": "ce2847b0e16d",
-      "title": "21st CCLC Staff",
-      "district": "Springdale SD",
-      "location": "George Junior High",
-      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=013533",
-      "platform": "WinOcular",
-      "category": "school",
-      "match_reason": "cclc",
-      "posted_date": "",
-      "first_seen": "2026-05-04"
-    },
-    {
-      "id": "87b52b1a2a8f",
-      "title": "After School Staff for our 21st century CCLC program",
-      "district": "Springdale SD",
-      "location": "Parson Hills Elementary",
-      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=014633",
-      "platform": "WinOcular",
-      "category": "school",
-      "match_reason": "cclc",
-      "posted_date": "",
-      "first_seen": "2026-12-02"
+      "id": "141b595d7e8e",
+      "title": "2027 Multimedia Summer Intern",
+      "district": "Crystal Bridges / AWE",
+      "location": "Bentonville, AR",
+      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/XMLNAME-2027-Multimedia-Summer-Intern_JR2680",
+      "platform": "Workday",
+      "category": "community",
+      "match_reason": "multimedia",
+      "posted_date": "Posted 21 Days Ago",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "d069032aabcc",
@@ -38,6 +26,30 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "16d7f710cee2",
+      "title": "COMMERCE PROGRAM COORDINATOR",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-COORDINATOR-AR-72202/1460728500/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program coordinator",
+      "posted_date": "",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "0e6eb091b0c0",
+      "title": "COMMERCE PROGRAM COORDINATOR",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-COORDINATOR-AR-72202/1460728600/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program coordinator",
+      "posted_date": "",
+      "first_seen": "2026-12-23"
+    },
+    {
       "id": "529271a88a6a",
       "title": "IT Specialist",
       "district": "VA Arkansas (USAJobs)",
@@ -50,16 +62,16 @@
       "first_seen": "2026-09-29"
     },
     {
-      "id": "b00e37e178cf",
-      "title": "2027/28 Colbert Junior High Librarian/Media Specialist",
-      "district": "Adzuna \u00b7 Fayetteville Public Schools",
-      "location": "Fayetteville, Washington County",
-      "url": "https://www.adzuna.com/details/5978310290?utm_medium=api&utm_source=344300f1",
+      "id": "e862fdc21d14",
+      "title": "Media Specialist / Librarian",
+      "district": "Adzuna \u00b7 Huntsville School District",
+      "location": "Saint Paul, Madison County",
+      "url": "https://www.adzuna.com/details/5997459903?utm_medium=api&utm_source=344300f1",
       "platform": "Adzuna",
       "category": "community",
       "match_reason": "media specialist",
       "posted_date": "",
-      "first_seen": "2026-12-20"
+      "first_seen": "2026-12-23"
     }
   ],
   "sources": [
