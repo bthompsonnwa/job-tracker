@@ -1,18 +1,6 @@
 {
-  "last_updated": "2026-12-23T19:34",
+  "last_updated": "2026-12-24T19:30",
   "jobs": [
-    {
-      "id": "141b595d7e8e",
-      "title": "2027 Multimedia Summer Intern",
-      "district": "Crystal Bridges / AWE",
-      "location": "Bentonville, AR",
-      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/XMLNAME-2027-Multimedia-Summer-Intern_JR2680",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "multimedia",
-      "posted_date": "Posted 21 Days Ago",
-      "first_seen": "2026-12-23"
-    },
     {
       "id": "d069032aabcc",
       "title": "Information Technology Help Desk Technician",
@@ -26,28 +14,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "16d7f710cee2",
-      "title": "COMMERCE PROGRAM COORDINATOR",
+      "id": "17c402b4e2d0",
+      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
       "district": "AR State Jobs",
       "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-COORDINATOR-AR-72202/1460728500/",
+      "url": "https://arcareers.arkansas.gov/job/Beebe-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1448570200/",
       "platform": "SuccessFactors",
       "category": "school",
-      "match_reason": "program coordinator",
+      "match_reason": "program specialist",
       "posted_date": "",
-      "first_seen": "2026-12-23"
-    },
-    {
-      "id": "0e6eb091b0c0",
-      "title": "COMMERCE PROGRAM COORDINATOR",
-      "district": "AR State Jobs",
-      "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Little-Rock-COMMERCE-PROGRAM-COORDINATOR-AR-72202/1460728600/",
-      "platform": "SuccessFactors",
-      "category": "school",
-      "match_reason": "program coordinator",
-      "posted_date": "",
-      "first_seen": "2026-12-23"
+      "first_seen": "2026-12-24"
     },
     {
       "id": "529271a88a6a",
