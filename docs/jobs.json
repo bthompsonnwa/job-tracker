@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:30",
+  "last_updated": "2026-12-25T19:18",
   "jobs": [
     {
       "id": "d069032aabcc",
@@ -14,16 +14,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "17c402b4e2d0",
-      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "id": "edffcc571c6c",
+      "title": "MEDIA SPECIALIST",
       "district": "AR State Jobs",
       "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Beebe-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1448570200/",
+      "url": "https://arcareers.arkansas.gov/job/Little-Rock-MEDIA-SPECIALIST-AR-72207/1457992000/",
       "platform": "SuccessFactors",
       "category": "school",
-      "match_reason": "program specialist",
+      "match_reason": "media specialist",
       "posted_date": "",
-      "first_seen": "2026-12-24"
+      "first_seen": "2026-12-25"
     },
     {
       "id": "529271a88a6a",
@@ -48,6 +48,18 @@
       "match_reason": "media specialist",
       "posted_date": "",
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "b00e37e178cf",
+      "title": "2027/28 Colbert Junior High Librarian/Media Specialist",
+      "district": "Adzuna \u00b7 Fayetteville Public Schools",
+      "location": "Fayetteville, Washington County",
+      "url": "https://www.adzuna.com/details/5978310290?utm_medium=api&utm_source=344300f1",
+      "platform": "Adzuna",
+      "category": "community",
+      "match_reason": "media specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-25"
     }
   ],
   "sources": [
