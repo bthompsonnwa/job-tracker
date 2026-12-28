@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-27T18:27",
+  "last_updated": "2026-12-28T23:18",
   "jobs": [
+    {
+      "id": "ce2847b0e16d",
+      "title": "21st CCLC Staff",
+      "district": "Springdale SD",
+      "location": "George Junior High",
+      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=013533",
+      "platform": "WinOcular",
+      "category": "school",
+      "match_reason": "cclc",
+      "posted_date": "",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "87b52b1a2a8f",
+      "title": "After School Staff for our 21st century CCLC program",
+      "district": "Springdale SD",
+      "location": "Parson Hills Elementary",
+      "url": "https://apply.sdale.org/winocular/workspace/wSpace.exe?Action=wsViewPosting&postingID=014633",
+      "platform": "WinOcular",
+      "category": "school",
+      "match_reason": "cclc",
+      "posted_date": "",
+      "first_seen": "2026-12-28"
+    },
     {
       "id": "d069032aabcc",
       "title": "Information Technology Help Desk Technician",
@@ -12,6 +36,18 @@
       "match_reason": "help desk",
       "posted_date": "",
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "17c402b4e2d0",
+      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "district": "AR State Jobs",
+      "location": "NW Arkansas",
+      "url": "https://arcareers.arkansas.gov/job/Beebe-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1448570200/",
+      "platform": "SuccessFactors",
+      "category": "school",
+      "match_reason": "program specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "529271a88a6a",
