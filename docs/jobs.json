@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T20:31",
+  "last_updated": "2027-01-01T20:47",
   "jobs": [
     {
       "id": "ce2847b0e16d",
@@ -26,42 +26,6 @@
       "first_seen": "2026-12-28"
     },
     {
-      "id": "141b595d7e8e",
-      "title": "2027 Multimedia Summer Intern",
-      "district": "Crystal Bridges / AWE",
-      "location": "Bentonville, AR",
-      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/XMLNAME-2027-Multimedia-Summer-Intern_JR2680",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "multimedia",
-      "posted_date": "Posted 29 Days Ago",
-      "first_seen": "2026-12-31"
-    },
-    {
-      "id": "6520b55d49dc",
-      "title": "Art Bridges Academic Year 2027-28 Professional Learning Internship",
-      "district": "Crystal Bridges / AWE",
-      "location": "Bentonville, AR",
-      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/Art-Bridges-Academic-Year-2027-28-Professional-Learning-Internship_JR2654",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "professional learning",
-      "posted_date": "Posted 30+ Days Ago",
-      "first_seen": "2026-12-31"
-    },
-    {
-      "id": "ee84c2c4e415",
-      "title": "Art Bridges Summer 2027 Professional Learning and Engagement Internship",
-      "district": "Crystal Bridges / AWE",
-      "location": "Bentonville, AR",
-      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/Art-Bridges-Summer-2027-Professional-Learning-and-Engagement-Internship_JR2651",
-      "platform": "Workday",
-      "category": "community",
-      "match_reason": "professional learning",
-      "posted_date": "Posted 30+ Days Ago",
-      "first_seen": "2026-12-31"
-    },
-    {
       "id": "d069032aabcc",
       "title": "Information Technology Help Desk Technician",
       "district": "UCA",
@@ -74,16 +38,16 @@
       "first_seen": "2026-12-16"
     },
     {
-      "id": "17c402b4e2d0",
-      "title": "EARLY CHILDHOOD PROGRAM SPECIALIST",
+      "id": "91af2543f3c6",
+      "title": "HEALTH PROGRAM SPECIALIST",
       "district": "AR State Jobs",
       "location": "NW Arkansas",
-      "url": "https://arcareers.arkansas.gov/job/Beebe-EARLY-CHILDHOOD-PROGRAM-SPECIALIST-AR-72201/1448570200/",
+      "url": "https://arcareers.arkansas.gov/job/Prescott-HEALTH-PROGRAM-SPECIALIST-AR-71857/1462057200/",
       "platform": "SuccessFactors",
       "category": "school",
       "match_reason": "program specialist",
       "posted_date": "",
-      "first_seen": "2026-12-31"
+      "first_seen": "2027-01-01"
     },
     {
       "id": "e862fdc21d14",
